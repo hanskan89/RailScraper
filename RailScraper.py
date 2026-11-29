@@ -470,10 +470,12 @@ class RailScraper:
             font-size: 0.8em;
         }}
         .train-number {{
-            font-size: 0.7em;
-            color: #4a4d5a;
-            background: #1a1d28;
-            padding: 2px 6px;
+            font-size: 0.75em;
+            font-weight: 600;
+            color: #c5cae3;
+            background: #262a3a;
+            border: 1px solid #3a3f55;
+            padding: 2px 7px;
             border-radius: 4px;
             margin-left: 4px;
             font-family: 'SF Mono', 'Fira Code', monospace;
