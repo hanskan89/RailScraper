@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02 17:13:52",
-  "service_date": "2026-12-02",
+  "last_updated": "2026-12-03 21:19:17",
+  "service_date": "2026-12-03",
   "stations": {
     "laagri": {
       "name": "Laagri",
@@ -47,61 +47,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "17:25",
-              "arrival": "17:42",
-              "train": "76"
-            },
-            {
-              "departure": "17:33",
-              "arrival": "17:54",
-              "train": "562"
-            },
-            {
-              "departure": "17:53",
-              "arrival": "18:14",
-              "train": "758"
-            },
-            {
-              "departure": "18:13",
-              "arrival": "18:34",
-              "train": "662"
-            },
-            {
-              "departure": "18:33",
-              "arrival": "18:54",
-              "train": "564"
-            },
-            {
-              "departure": "18:53",
-              "arrival": "19:14",
-              "train": "588"
-            },
-            {
-              "departure": "19:13",
-              "arrival": "19:34",
-              "train": "664"
-            },
-            {
-              "departure": "19:33",
-              "arrival": "19:54",
-              "train": "566"
-            },
-            {
-              "departure": "20:03",
-              "arrival": "20:24",
-              "train": "666"
-            },
-            {
-              "departure": "20:33",
-              "arrival": "20:54",
-              "train": "568"
-            },
-            {
-              "departure": "21:03",
-              "arrival": "21:24",
-              "train": "668"
-            },
-            {
               "departure": "21:33",
               "arrival": "21:54",
               "train": "570"
@@ -127,61 +72,6 @@
           "from": "tallinn",
           "to": "laagri",
           "timetable": [
-            {
-              "departure": "17:16",
-              "arrival": "17:34",
-              "train": "53"
-            },
-            {
-              "departure": "17:25",
-              "arrival": "17:46",
-              "train": "587"
-            },
-            {
-              "departure": "17:45",
-              "arrival": "18:06",
-              "train": "565"
-            },
-            {
-              "departure": "18:05",
-              "arrival": "18:26",
-              "train": "663"
-            },
-            {
-              "departure": "18:25",
-              "arrival": "18:46",
-              "train": "757"
-            },
-            {
-              "departure": "18:45",
-              "arrival": "19:06",
-              "train": "567"
-            },
-            {
-              "departure": "19:15",
-              "arrival": "19:36",
-              "train": "665"
-            },
-            {
-              "departure": "19:45",
-              "arrival": "20:06",
-              "train": "569"
-            },
-            {
-              "departure": "20:15",
-              "arrival": "20:36",
-              "train": "667"
-            },
-            {
-              "departure": "20:45",
-              "arrival": "21:06",
-              "train": "571"
-            },
-            {
-              "departure": "21:15",
-              "arrival": "21:36",
-              "train": "669"
-            },
             {
               "departure": "21:45",
               "arrival": "22:06",
@@ -224,61 +114,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "17:18",
-              "arrival": "17:34",
-              "train": "660"
-            },
-            {
-              "departure": "17:38",
-              "arrival": "17:54",
-              "train": "562"
-            },
-            {
-              "departure": "17:58",
-              "arrival": "18:14",
-              "train": "758"
-            },
-            {
-              "departure": "18:18",
-              "arrival": "18:34",
-              "train": "662"
-            },
-            {
-              "departure": "18:38",
-              "arrival": "18:54",
-              "train": "564"
-            },
-            {
-              "departure": "18:58",
-              "arrival": "19:14",
-              "train": "588"
-            },
-            {
-              "departure": "19:18",
-              "arrival": "19:34",
-              "train": "664"
-            },
-            {
-              "departure": "19:38",
-              "arrival": "19:54",
-              "train": "566"
-            },
-            {
-              "departure": "20:08",
-              "arrival": "20:24",
-              "train": "666"
-            },
-            {
-              "departure": "20:38",
-              "arrival": "20:54",
-              "train": "568"
-            },
-            {
-              "departure": "21:08",
-              "arrival": "21:24",
-              "train": "668"
-            },
-            {
               "departure": "21:38",
               "arrival": "21:54",
               "train": "570"
@@ -304,71 +139,6 @@
           "from": "tallinn",
           "to": "kivimae",
           "timetable": [
-            {
-              "departure": "17:25",
-              "arrival": "17:41",
-              "train": "587"
-            },
-            {
-              "departure": "17:45",
-              "arrival": "18:01",
-              "train": "565"
-            },
-            {
-              "departure": "18:05",
-              "arrival": "18:21",
-              "train": "663"
-            },
-            {
-              "departure": "18:25",
-              "arrival": "18:41",
-              "train": "757"
-            },
-            {
-              "departure": "18:45",
-              "arrival": "19:01",
-              "train": "567"
-            },
-            {
-              "departure": "18:55",
-              "arrival": "19:11",
-              "train": "777"
-            },
-            {
-              "departure": "19:15",
-              "arrival": "19:31",
-              "train": "665"
-            },
-            {
-              "departure": "19:45",
-              "arrival": "20:01",
-              "train": "569"
-            },
-            {
-              "departure": "19:55",
-              "arrival": "20:11",
-              "train": "779"
-            },
-            {
-              "departure": "20:05",
-              "arrival": "20:21",
-              "train": "781"
-            },
-            {
-              "departure": "20:15",
-              "arrival": "20:31",
-              "train": "667"
-            },
-            {
-              "departure": "20:45",
-              "arrival": "21:01",
-              "train": "571"
-            },
-            {
-              "departure": "21:15",
-              "arrival": "21:31",
-              "train": "669"
-            },
             {
               "departure": "21:45",
               "arrival": "22:01",
@@ -411,61 +181,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "17:24",
-              "arrival": "17:34",
-              "train": "660"
-            },
-            {
-              "departure": "17:44",
-              "arrival": "17:54",
-              "train": "562"
-            },
-            {
-              "departure": "18:04",
-              "arrival": "18:14",
-              "train": "758"
-            },
-            {
-              "departure": "18:24",
-              "arrival": "18:34",
-              "train": "662"
-            },
-            {
-              "departure": "18:44",
-              "arrival": "18:54",
-              "train": "564"
-            },
-            {
-              "departure": "19:04",
-              "arrival": "19:14",
-              "train": "588"
-            },
-            {
-              "departure": "19:24",
-              "arrival": "19:34",
-              "train": "664"
-            },
-            {
-              "departure": "19:44",
-              "arrival": "19:54",
-              "train": "566"
-            },
-            {
-              "departure": "20:14",
-              "arrival": "20:24",
-              "train": "666"
-            },
-            {
-              "departure": "20:44",
-              "arrival": "20:54",
-              "train": "568"
-            },
-            {
-              "departure": "21:14",
-              "arrival": "21:24",
-              "train": "668"
-            },
-            {
               "departure": "21:44",
               "arrival": "21:54",
               "train": "570"
@@ -491,71 +206,6 @@
           "from": "tallinn",
           "to": "rahumae",
           "timetable": [
-            {
-              "departure": "17:25",
-              "arrival": "17:35",
-              "train": "587"
-            },
-            {
-              "departure": "17:45",
-              "arrival": "17:55",
-              "train": "565"
-            },
-            {
-              "departure": "18:05",
-              "arrival": "18:15",
-              "train": "663"
-            },
-            {
-              "departure": "18:25",
-              "arrival": "18:35",
-              "train": "757"
-            },
-            {
-              "departure": "18:45",
-              "arrival": "18:55",
-              "train": "567"
-            },
-            {
-              "departure": "18:55",
-              "arrival": "19:05",
-              "train": "777"
-            },
-            {
-              "departure": "19:15",
-              "arrival": "19:25",
-              "train": "665"
-            },
-            {
-              "departure": "19:45",
-              "arrival": "19:55",
-              "train": "569"
-            },
-            {
-              "departure": "19:55",
-              "arrival": "20:05",
-              "train": "779"
-            },
-            {
-              "departure": "20:05",
-              "arrival": "20:15",
-              "train": "781"
-            },
-            {
-              "departure": "20:15",
-              "arrival": "20:25",
-              "train": "667"
-            },
-            {
-              "departure": "20:45",
-              "arrival": "20:55",
-              "train": "571"
-            },
-            {
-              "departure": "21:15",
-              "arrival": "21:25",
-              "train": "669"
-            },
             {
               "departure": "21:45",
               "arrival": "21:55",
@@ -598,66 +248,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "17:22",
-              "arrival": "17:34",
-              "train": "660"
-            },
-            {
-              "departure": "17:32",
-              "arrival": "17:42",
-              "train": "76"
-            },
-            {
-              "departure": "17:42",
-              "arrival": "17:54",
-              "train": "562"
-            },
-            {
-              "departure": "18:02",
-              "arrival": "18:14",
-              "train": "758"
-            },
-            {
-              "departure": "18:22",
-              "arrival": "18:34",
-              "train": "662"
-            },
-            {
-              "departure": "18:42",
-              "arrival": "18:54",
-              "train": "564"
-            },
-            {
-              "departure": "19:02",
-              "arrival": "19:14",
-              "train": "588"
-            },
-            {
-              "departure": "19:22",
-              "arrival": "19:34",
-              "train": "664"
-            },
-            {
-              "departure": "19:42",
-              "arrival": "19:54",
-              "train": "566"
-            },
-            {
-              "departure": "20:12",
-              "arrival": "20:24",
-              "train": "666"
-            },
-            {
-              "departure": "20:42",
-              "arrival": "20:54",
-              "train": "568"
-            },
-            {
-              "departure": "21:12",
-              "arrival": "21:24",
-              "train": "668"
-            },
-            {
               "departure": "21:42",
               "arrival": "21:54",
               "train": "570"
@@ -683,76 +273,6 @@
           "from": "tallinn",
           "to": "nomme",
           "timetable": [
-            {
-              "departure": "17:16",
-              "arrival": "17:26",
-              "train": "53"
-            },
-            {
-              "departure": "17:25",
-              "arrival": "17:37",
-              "train": "587"
-            },
-            {
-              "departure": "17:45",
-              "arrival": "17:57",
-              "train": "565"
-            },
-            {
-              "departure": "18:05",
-              "arrival": "18:17",
-              "train": "663"
-            },
-            {
-              "departure": "18:25",
-              "arrival": "18:37",
-              "train": "757"
-            },
-            {
-              "departure": "18:45",
-              "arrival": "18:57",
-              "train": "567"
-            },
-            {
-              "departure": "18:55",
-              "arrival": "19:07",
-              "train": "777"
-            },
-            {
-              "departure": "19:15",
-              "arrival": "19:27",
-              "train": "665"
-            },
-            {
-              "departure": "19:45",
-              "arrival": "19:57",
-              "train": "569"
-            },
-            {
-              "departure": "19:55",
-              "arrival": "20:07",
-              "train": "779"
-            },
-            {
-              "departure": "20:05",
-              "arrival": "20:17",
-              "train": "781"
-            },
-            {
-              "departure": "20:15",
-              "arrival": "20:27",
-              "train": "667"
-            },
-            {
-              "departure": "20:45",
-              "arrival": "20:57",
-              "train": "571"
-            },
-            {
-              "departure": "21:15",
-              "arrival": "21:27",
-              "train": "669"
-            },
             {
               "departure": "21:45",
               "arrival": "21:57",
@@ -795,76 +315,6 @@
           "to": "nomme",
           "timetable": [
             {
-              "departure": "17:19",
-              "arrival": "17:26",
-              "train": "53"
-            },
-            {
-              "departure": "17:28",
-              "arrival": "17:37",
-              "train": "587"
-            },
-            {
-              "departure": "17:48",
-              "arrival": "17:57",
-              "train": "565"
-            },
-            {
-              "departure": "18:08",
-              "arrival": "18:17",
-              "train": "663"
-            },
-            {
-              "departure": "18:28",
-              "arrival": "18:37",
-              "train": "757"
-            },
-            {
-              "departure": "18:48",
-              "arrival": "18:57",
-              "train": "567"
-            },
-            {
-              "departure": "18:58",
-              "arrival": "19:07",
-              "train": "777"
-            },
-            {
-              "departure": "19:18",
-              "arrival": "19:27",
-              "train": "665"
-            },
-            {
-              "departure": "19:48",
-              "arrival": "19:57",
-              "train": "569"
-            },
-            {
-              "departure": "19:58",
-              "arrival": "20:07",
-              "train": "779"
-            },
-            {
-              "departure": "20:08",
-              "arrival": "20:17",
-              "train": "781"
-            },
-            {
-              "departure": "20:18",
-              "arrival": "20:27",
-              "train": "667"
-            },
-            {
-              "departure": "20:48",
-              "arrival": "20:57",
-              "train": "571"
-            },
-            {
-              "departure": "21:18",
-              "arrival": "21:27",
-              "train": "669"
-            },
-            {
               "departure": "21:48",
               "arrival": "21:57",
               "train": "573"
@@ -895,66 +345,6 @@
           "from": "nomme",
           "to": "lillekula",
           "timetable": [
-            {
-              "departure": "17:22",
-              "arrival": "17:31",
-              "train": "660"
-            },
-            {
-              "departure": "17:32",
-              "arrival": "17:39",
-              "train": "76"
-            },
-            {
-              "departure": "17:42",
-              "arrival": "17:51",
-              "train": "562"
-            },
-            {
-              "departure": "18:02",
-              "arrival": "18:11",
-              "train": "758"
-            },
-            {
-              "departure": "18:22",
-              "arrival": "18:31",
-              "train": "662"
-            },
-            {
-              "departure": "18:42",
-              "arrival": "18:51",
-              "train": "564"
-            },
-            {
-              "departure": "19:02",
-              "arrival": "19:11",
-              "train": "588"
-            },
-            {
-              "departure": "19:22",
-              "arrival": "19:31",
-              "train": "664"
-            },
-            {
-              "departure": "19:42",
-              "arrival": "19:51",
-              "train": "566"
-            },
-            {
-              "departure": "20:12",
-              "arrival": "20:21",
-              "train": "666"
-            },
-            {
-              "departure": "20:42",
-              "arrival": "20:51",
-              "train": "568"
-            },
-            {
-              "departure": "21:12",
-              "arrival": "21:21",
-              "train": "668"
-            },
             {
               "departure": "21:42",
               "arrival": "21:51",
