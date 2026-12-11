@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10 10:08:54",
-  "service_date": "2026-12-10",
+  "last_updated": "2026-12-11 11:22:24",
+  "service_date": "2026-12-11",
   "stations": {
     "laagri": {
       "name": "Laagri",
@@ -46,26 +46,6 @@
           "from": "laagri",
           "to": "tallinn",
           "timetable": [
-            {
-              "departure": "10:13",
-              "arrival": "10:34",
-              "train": "646"
-            },
-            {
-              "departure": "10:33",
-              "arrival": "10:54",
-              "train": "548"
-            },
-            {
-              "departure": "10:53",
-              "arrival": "11:14",
-              "train": "750"
-            },
-            {
-              "departure": "11:13",
-              "arrival": "11:34",
-              "train": "648"
-            },
             {
               "departure": "11:33",
               "arrival": "11:54",
@@ -237,21 +217,6 @@
           "from": "tallinn",
           "to": "laagri",
           "timetable": [
-            {
-              "departure": "10:25",
-              "arrival": "10:46",
-              "train": "581"
-            },
-            {
-              "departure": "10:45",
-              "arrival": "11:06",
-              "train": "551"
-            },
-            {
-              "departure": "11:05",
-              "arrival": "11:26",
-              "train": "649"
-            },
             {
               "departure": "11:25",
               "arrival": "11:46",
@@ -454,26 +419,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "10:18",
-              "arrival": "10:34",
-              "train": "646"
-            },
-            {
-              "departure": "10:38",
-              "arrival": "10:54",
-              "train": "548"
-            },
-            {
-              "departure": "10:58",
-              "arrival": "11:14",
-              "train": "750"
-            },
-            {
-              "departure": "11:18",
-              "arrival": "11:34",
-              "train": "648"
-            },
-            {
               "departure": "11:38",
               "arrival": "11:54",
               "train": "550"
@@ -654,21 +599,6 @@
           "from": "tallinn",
           "to": "kivimae",
           "timetable": [
-            {
-              "departure": "10:25",
-              "arrival": "10:41",
-              "train": "581"
-            },
-            {
-              "departure": "10:45",
-              "arrival": "11:01",
-              "train": "551"
-            },
-            {
-              "departure": "11:05",
-              "arrival": "11:21",
-              "train": "649"
-            },
             {
               "departure": "11:25",
               "arrival": "11:41",
@@ -866,21 +796,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "10:24",
-              "arrival": "10:34",
-              "train": "646"
-            },
-            {
-              "departure": "10:44",
-              "arrival": "10:54",
-              "train": "548"
-            },
-            {
-              "departure": "11:04",
-              "arrival": "11:14",
-              "train": "750"
-            },
-            {
               "departure": "11:24",
               "arrival": "11:34",
               "train": "648"
@@ -1066,21 +981,6 @@
           "from": "tallinn",
           "to": "rahumae",
           "timetable": [
-            {
-              "departure": "10:25",
-              "arrival": "10:35",
-              "train": "581"
-            },
-            {
-              "departure": "10:45",
-              "arrival": "10:55",
-              "train": "551"
-            },
-            {
-              "departure": "11:05",
-              "arrival": "11:15",
-              "train": "649"
-            },
             {
               "departure": "11:25",
               "arrival": "11:35",
@@ -1278,26 +1178,6 @@
           "to": "tallinn",
           "timetable": [
             {
-              "departure": "10:22",
-              "arrival": "10:34",
-              "train": "646"
-            },
-            {
-              "departure": "10:42",
-              "arrival": "10:54",
-              "train": "548"
-            },
-            {
-              "departure": "11:02",
-              "arrival": "11:14",
-              "train": "750"
-            },
-            {
-              "departure": "11:22",
-              "arrival": "11:34",
-              "train": "648"
-            },
-            {
               "departure": "11:42",
               "arrival": "11:54",
               "train": "550"
@@ -1483,21 +1363,6 @@
           "from": "tallinn",
           "to": "nomme",
           "timetable": [
-            {
-              "departure": "10:25",
-              "arrival": "10:37",
-              "train": "581"
-            },
-            {
-              "departure": "10:45",
-              "arrival": "10:57",
-              "train": "551"
-            },
-            {
-              "departure": "11:05",
-              "arrival": "11:17",
-              "train": "649"
-            },
             {
               "departure": "11:25",
               "arrival": "11:37",
@@ -1715,21 +1580,6 @@
           "to": "nomme",
           "timetable": [
             {
-              "departure": "10:28",
-              "arrival": "10:37",
-              "train": "581"
-            },
-            {
-              "departure": "10:48",
-              "arrival": "10:57",
-              "train": "551"
-            },
-            {
-              "departure": "11:08",
-              "arrival": "11:17",
-              "train": "649"
-            },
-            {
               "departure": "11:28",
               "arrival": "11:37",
               "train": "749"
@@ -1935,26 +1785,6 @@
           "from": "nomme",
           "to": "lillekula",
           "timetable": [
-            {
-              "departure": "10:22",
-              "arrival": "10:31",
-              "train": "646"
-            },
-            {
-              "departure": "10:42",
-              "arrival": "10:51",
-              "train": "548"
-            },
-            {
-              "departure": "11:02",
-              "arrival": "11:11",
-              "train": "750"
-            },
-            {
-              "departure": "11:22",
-              "arrival": "11:31",
-              "train": "648"
-            },
             {
               "departure": "11:42",
               "arrival": "11:51",
