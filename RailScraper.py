@@ -74,7 +74,7 @@ class RailScraper:
         """Load configuration from JSON file."""
         default_config = {
             "stations": {
-                "laagri":    {"name": "Laagri",    "lat": 59.3544, "lng": 24.6275},
+                "paaskula":  {"name": "Pääsküla",  "lat": 59.3696, "lng": 24.6419},
                 "kivimae":   {"name": "Kivimäe",   "lat": 59.3770, "lng": 24.6566},
                 "rahumae":   {"name": "Rahumäe",   "lat": 59.3888, "lng": 24.7044},
                 "nomme":     {"name": "Nõmme",     "lat": 59.3861, "lng": 24.6863},
@@ -83,12 +83,12 @@ class RailScraper:
             },
             "route_pairs": [
                 {
-                    "id": "laagri-tallinn",
-                    "label": "Laagri ↔ Tallinn",
-                    "stations": ["laagri", "tallinn"],
+                    "id": "paaskula-tallinn",
+                    "label": "Pääsküla ↔ Tallinn",
+                    "stations": ["paaskula", "tallinn"],
                     "url_templates": {
-                        "laagri-tallinn": "https://elron.pilet.ee/et/otsing/Laagri/Tallinn/{date}",
-                        "tallinn-laagri": "https://elron.pilet.ee/et/otsing/Tallinn/Laagri/{date}"
+                        "paaskula-tallinn": "https://elron.pilet.ee/et/otsing/P%C3%A4%C3%A4sk%C3%BCla/Tallinn/{date}",
+                        "tallinn-paaskula": "https://elron.pilet.ee/et/otsing/Tallinn/P%C3%A4%C3%A4sk%C3%BCla/{date}"
                     },
                     "selectors": {"trip_container": ".trip-summary__timespan"}
                 },
