@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27 01:10:04",
-  "service_date": "2026-12-27",
+  "last_updated": "2026-12-28 01:56:19",
+  "service_date": "2026-12-28",
   "stations": {
     "paaskula": {
       "name": "P\u00e4\u00e4sk\u00fcla",
@@ -52,6 +52,16 @@
               "train": "772"
             },
             {
+              "departure": "05:36",
+              "arrival": "05:54",
+              "train": "740"
+            },
+            {
+              "departure": "06:06",
+              "arrival": "06:24",
+              "train": "742"
+            },
+            {
               "departure": "06:36",
               "arrival": "06:54",
               "train": "540"
@@ -62,9 +72,19 @@
               "train": "640"
             },
             {
+              "departure": "07:08",
+              "arrival": "07:22",
+              "train": "50"
+            },
+            {
               "departure": "07:16",
               "arrival": "07:34",
-              "train": "780"
+              "train": "764"
+            },
+            {
+              "departure": "07:28",
+              "arrival": "07:42",
+              "train": "64"
             },
             {
               "departure": "07:36",
@@ -72,9 +92,19 @@
               "train": "542"
             },
             {
+              "departure": "07:48",
+              "arrival": "08:02",
+              "train": "72"
+            },
+            {
               "departure": "07:56",
               "arrival": "08:14",
               "train": "580"
+            },
+            {
+              "departure": "08:08",
+              "arrival": "08:22",
+              "train": "52"
             },
             {
               "departure": "08:16",
@@ -82,9 +112,9 @@
               "train": "642"
             },
             {
-              "departure": "08:26",
-              "arrival": "08:44",
-              "train": "782"
+              "departure": "08:28",
+              "arrival": "08:42",
+              "train": "74"
             },
             {
               "departure": "08:36",
@@ -202,6 +232,11 @@
               "train": "558"
             },
             {
+              "departure": "15:46",
+              "arrival": "16:04",
+              "train": "776"
+            },
+            {
               "departure": "15:56",
               "arrival": "16:14",
               "train": "756"
@@ -230,6 +265,11 @@
               "departure": "17:16",
               "arrival": "17:34",
               "train": "660"
+            },
+            {
+              "departure": "17:28",
+              "arrival": "17:42",
+              "train": "76"
             },
             {
               "departure": "17:36",
@@ -313,6 +353,16 @@
               "train": "541"
             },
             {
+              "departure": "06:15",
+              "arrival": "06:34",
+              "train": "675"
+            },
+            {
+              "departure": "06:35",
+              "arrival": "06:50",
+              "train": "71"
+            },
+            {
               "departure": "06:45",
               "arrival": "07:04",
               "train": "543"
@@ -328,6 +378,11 @@
               "train": "743"
             },
             {
+              "departure": "07:37",
+              "arrival": "07:52",
+              "train": "73"
+            },
+            {
               "departure": "07:45",
               "arrival": "08:04",
               "train": "545"
@@ -338,14 +393,29 @@
               "train": "643"
             },
             {
+              "departure": "08:15",
+              "arrival": "08:33",
+              "train": "771"
+            },
+            {
               "departure": "08:25",
               "arrival": "08:44",
               "train": "745"
             },
             {
+              "departure": "08:35",
+              "arrival": "08:53",
+              "train": "773"
+            },
+            {
               "departure": "08:45",
               "arrival": "09:04",
               "train": "547"
+            },
+            {
+              "departure": "08:55",
+              "arrival": "09:13",
+              "train": "775"
             },
             {
               "departure": "09:05",
@@ -458,9 +528,19 @@
               "train": "659"
             },
             {
+              "departure": "16:16",
+              "arrival": "16:31",
+              "train": "51"
+            },
+            {
               "departure": "16:25",
               "arrival": "16:44",
               "train": "755"
+            },
+            {
+              "departure": "16:36",
+              "arrival": "16:51",
+              "train": "75"
             },
             {
               "departure": "16:45",
@@ -468,9 +548,19 @@
               "train": "563"
             },
             {
+              "departure": "16:56",
+              "arrival": "17:11",
+              "train": "77"
+            },
+            {
               "departure": "17:05",
               "arrival": "17:24",
               "train": "661"
+            },
+            {
+              "departure": "17:16",
+              "arrival": "17:31",
+              "train": "53"
             },
             {
               "departure": "17:25",
@@ -496,6 +586,11 @@
               "departure": "18:45",
               "arrival": "19:04",
               "train": "567"
+            },
+            {
+              "departure": "18:55",
+              "arrival": "19:13",
+              "train": "777"
             },
             {
               "departure": "19:15",
@@ -579,6 +674,16 @@
               "train": "772"
             },
             {
+              "departure": "05:38",
+              "arrival": "05:54",
+              "train": "740"
+            },
+            {
+              "departure": "06:08",
+              "arrival": "06:24",
+              "train": "742"
+            },
+            {
               "departure": "06:38",
               "arrival": "06:54",
               "train": "540"
@@ -591,7 +696,7 @@
             {
               "departure": "07:18",
               "arrival": "07:34",
-              "train": "780"
+              "train": "764"
             },
             {
               "departure": "07:38",
@@ -607,11 +712,6 @@
               "departure": "08:18",
               "arrival": "08:34",
               "train": "642"
-            },
-            {
-              "departure": "08:28",
-              "arrival": "08:44",
-              "train": "782"
             },
             {
               "departure": "08:38",
@@ -729,6 +829,11 @@
               "train": "558"
             },
             {
+              "departure": "15:48",
+              "arrival": "16:04",
+              "train": "776"
+            },
+            {
               "departure": "15:58",
               "arrival": "16:14",
               "train": "756"
@@ -840,6 +945,11 @@
               "train": "541"
             },
             {
+              "departure": "06:15",
+              "arrival": "06:31",
+              "train": "675"
+            },
+            {
               "departure": "06:45",
               "arrival": "07:01",
               "train": "543"
@@ -865,14 +975,29 @@
               "train": "643"
             },
             {
+              "departure": "08:15",
+              "arrival": "08:31",
+              "train": "771"
+            },
+            {
               "departure": "08:25",
               "arrival": "08:41",
               "train": "745"
             },
             {
+              "departure": "08:35",
+              "arrival": "08:51",
+              "train": "773"
+            },
+            {
               "departure": "08:45",
               "arrival": "09:01",
               "train": "547"
+            },
+            {
+              "departure": "08:55",
+              "arrival": "09:11",
+              "train": "775"
             },
             {
               "departure": "09:05",
@@ -1025,6 +1150,11 @@
               "train": "567"
             },
             {
+              "departure": "18:55",
+              "arrival": "19:11",
+              "train": "777"
+            },
+            {
               "departure": "19:15",
               "arrival": "19:31",
               "train": "665"
@@ -1106,6 +1236,16 @@
               "train": "772"
             },
             {
+              "departure": "05:44",
+              "arrival": "05:54",
+              "train": "740"
+            },
+            {
+              "departure": "06:14",
+              "arrival": "06:24",
+              "train": "742"
+            },
+            {
               "departure": "06:44",
               "arrival": "06:54",
               "train": "540"
@@ -1118,7 +1258,7 @@
             {
               "departure": "07:24",
               "arrival": "07:34",
-              "train": "780"
+              "train": "764"
             },
             {
               "departure": "07:44",
@@ -1134,11 +1274,6 @@
               "departure": "08:24",
               "arrival": "08:34",
               "train": "642"
-            },
-            {
-              "departure": "08:34",
-              "arrival": "08:44",
-              "train": "782"
             },
             {
               "departure": "08:44",
@@ -1256,6 +1391,11 @@
               "train": "558"
             },
             {
+              "departure": "15:54",
+              "arrival": "16:04",
+              "train": "776"
+            },
+            {
               "departure": "16:04",
               "arrival": "16:14",
               "train": "756"
@@ -1367,6 +1507,11 @@
               "train": "541"
             },
             {
+              "departure": "06:15",
+              "arrival": "06:25",
+              "train": "675"
+            },
+            {
               "departure": "06:45",
               "arrival": "06:55",
               "train": "543"
@@ -1392,14 +1537,29 @@
               "train": "643"
             },
             {
+              "departure": "08:15",
+              "arrival": "08:25",
+              "train": "771"
+            },
+            {
               "departure": "08:25",
               "arrival": "08:35",
               "train": "745"
             },
             {
+              "departure": "08:35",
+              "arrival": "08:45",
+              "train": "773"
+            },
+            {
               "departure": "08:45",
               "arrival": "08:55",
               "train": "547"
+            },
+            {
+              "departure": "08:55",
+              "arrival": "09:05",
+              "train": "775"
             },
             {
               "departure": "09:05",
@@ -1552,6 +1712,11 @@
               "train": "567"
             },
             {
+              "departure": "18:55",
+              "arrival": "19:05",
+              "train": "777"
+            },
+            {
               "departure": "19:15",
               "arrival": "19:25",
               "train": "665"
@@ -1633,6 +1798,16 @@
               "train": "772"
             },
             {
+              "departure": "05:42",
+              "arrival": "05:54",
+              "train": "740"
+            },
+            {
+              "departure": "06:12",
+              "arrival": "06:24",
+              "train": "742"
+            },
+            {
               "departure": "06:42",
               "arrival": "06:54",
               "train": "540"
@@ -1643,9 +1818,19 @@
               "train": "640"
             },
             {
+              "departure": "07:12",
+              "arrival": "07:22",
+              "train": "50"
+            },
+            {
               "departure": "07:22",
               "arrival": "07:34",
-              "train": "780"
+              "train": "764"
+            },
+            {
+              "departure": "07:32",
+              "arrival": "07:42",
+              "train": "64"
             },
             {
               "departure": "07:42",
@@ -1653,9 +1838,19 @@
               "train": "542"
             },
             {
+              "departure": "07:52",
+              "arrival": "08:02",
+              "train": "72"
+            },
+            {
               "departure": "08:02",
               "arrival": "08:14",
               "train": "580"
+            },
+            {
+              "departure": "08:12",
+              "arrival": "08:22",
+              "train": "52"
             },
             {
               "departure": "08:22",
@@ -1664,8 +1859,8 @@
             },
             {
               "departure": "08:32",
-              "arrival": "08:44",
-              "train": "782"
+              "arrival": "08:42",
+              "train": "74"
             },
             {
               "departure": "08:42",
@@ -1783,6 +1978,11 @@
               "train": "558"
             },
             {
+              "departure": "15:52",
+              "arrival": "16:04",
+              "train": "776"
+            },
+            {
               "departure": "16:02",
               "arrival": "16:14",
               "train": "756"
@@ -1811,6 +2011,11 @@
               "departure": "17:22",
               "arrival": "17:34",
               "train": "660"
+            },
+            {
+              "departure": "17:32",
+              "arrival": "17:42",
+              "train": "76"
             },
             {
               "departure": "17:42",
@@ -1894,6 +2099,16 @@
               "train": "541"
             },
             {
+              "departure": "06:15",
+              "arrival": "06:27",
+              "train": "675"
+            },
+            {
+              "departure": "06:35",
+              "arrival": "06:45",
+              "train": "71"
+            },
+            {
               "departure": "06:45",
               "arrival": "06:57",
               "train": "543"
@@ -1909,6 +2124,11 @@
               "train": "743"
             },
             {
+              "departure": "07:37",
+              "arrival": "07:47",
+              "train": "73"
+            },
+            {
               "departure": "07:45",
               "arrival": "07:57",
               "train": "545"
@@ -1919,14 +2139,29 @@
               "train": "643"
             },
             {
+              "departure": "08:15",
+              "arrival": "08:27",
+              "train": "771"
+            },
+            {
               "departure": "08:25",
               "arrival": "08:37",
               "train": "745"
             },
             {
+              "departure": "08:35",
+              "arrival": "08:47",
+              "train": "773"
+            },
+            {
               "departure": "08:45",
               "arrival": "08:57",
               "train": "547"
+            },
+            {
+              "departure": "08:55",
+              "arrival": "09:07",
+              "train": "775"
             },
             {
               "departure": "09:05",
@@ -2039,9 +2274,19 @@
               "train": "659"
             },
             {
+              "departure": "16:16",
+              "arrival": "16:26",
+              "train": "51"
+            },
+            {
               "departure": "16:25",
               "arrival": "16:37",
               "train": "755"
+            },
+            {
+              "departure": "16:36",
+              "arrival": "16:46",
+              "train": "75"
             },
             {
               "departure": "16:45",
@@ -2049,9 +2294,19 @@
               "train": "563"
             },
             {
+              "departure": "16:56",
+              "arrival": "17:06",
+              "train": "77"
+            },
+            {
               "departure": "17:05",
               "arrival": "17:17",
               "train": "661"
+            },
+            {
+              "departure": "17:16",
+              "arrival": "17:26",
+              "train": "53"
             },
             {
               "departure": "17:25",
@@ -2077,6 +2332,11 @@
               "departure": "18:45",
               "arrival": "18:57",
               "train": "567"
+            },
+            {
+              "departure": "18:55",
+              "arrival": "19:07",
+              "train": "777"
             },
             {
               "departure": "19:15",
@@ -2160,6 +2420,16 @@
               "train": "541"
             },
             {
+              "departure": "06:18",
+              "arrival": "06:27",
+              "train": "675"
+            },
+            {
+              "departure": "06:38",
+              "arrival": "06:45",
+              "train": "71"
+            },
+            {
               "departure": "06:48",
               "arrival": "06:57",
               "train": "543"
@@ -2175,6 +2445,11 @@
               "train": "743"
             },
             {
+              "departure": "07:40",
+              "arrival": "07:47",
+              "train": "73"
+            },
+            {
               "departure": "07:48",
               "arrival": "07:57",
               "train": "545"
@@ -2185,14 +2460,29 @@
               "train": "643"
             },
             {
+              "departure": "08:18",
+              "arrival": "08:27",
+              "train": "771"
+            },
+            {
               "departure": "08:28",
               "arrival": "08:37",
               "train": "745"
             },
             {
+              "departure": "08:38",
+              "arrival": "08:47",
+              "train": "773"
+            },
+            {
               "departure": "08:48",
               "arrival": "08:57",
               "train": "547"
+            },
+            {
+              "departure": "08:58",
+              "arrival": "09:07",
+              "train": "775"
             },
             {
               "departure": "09:08",
@@ -2305,9 +2595,19 @@
               "train": "659"
             },
             {
+              "departure": "16:19",
+              "arrival": "16:26",
+              "train": "51"
+            },
+            {
               "departure": "16:28",
               "arrival": "16:37",
               "train": "755"
+            },
+            {
+              "departure": "16:39",
+              "arrival": "16:46",
+              "train": "75"
             },
             {
               "departure": "16:48",
@@ -2315,9 +2615,19 @@
               "train": "563"
             },
             {
+              "departure": "16:59",
+              "arrival": "17:06",
+              "train": "77"
+            },
+            {
               "departure": "17:08",
               "arrival": "17:17",
               "train": "661"
+            },
+            {
+              "departure": "17:19",
+              "arrival": "17:26",
+              "train": "53"
             },
             {
               "departure": "17:28",
@@ -2343,6 +2653,11 @@
               "departure": "18:48",
               "arrival": "18:57",
               "train": "567"
+            },
+            {
+              "departure": "18:58",
+              "arrival": "19:07",
+              "train": "777"
             },
             {
               "departure": "19:18",
@@ -2416,6 +2731,16 @@
               "train": "772"
             },
             {
+              "departure": "05:42",
+              "arrival": "05:51",
+              "train": "740"
+            },
+            {
+              "departure": "06:12",
+              "arrival": "06:21",
+              "train": "742"
+            },
+            {
               "departure": "06:42",
               "arrival": "06:51",
               "train": "540"
@@ -2426,9 +2751,19 @@
               "train": "640"
             },
             {
+              "departure": "07:12",
+              "arrival": "07:19",
+              "train": "50"
+            },
+            {
               "departure": "07:22",
               "arrival": "07:31",
-              "train": "780"
+              "train": "764"
+            },
+            {
+              "departure": "07:32",
+              "arrival": "07:39",
+              "train": "64"
             },
             {
               "departure": "07:42",
@@ -2436,9 +2771,19 @@
               "train": "542"
             },
             {
+              "departure": "07:52",
+              "arrival": "07:59",
+              "train": "72"
+            },
+            {
               "departure": "08:02",
               "arrival": "08:11",
               "train": "580"
+            },
+            {
+              "departure": "08:12",
+              "arrival": "08:19",
+              "train": "52"
             },
             {
               "departure": "08:22",
@@ -2447,8 +2792,8 @@
             },
             {
               "departure": "08:32",
-              "arrival": "08:41",
-              "train": "782"
+              "arrival": "08:39",
+              "train": "74"
             },
             {
               "departure": "08:42",
@@ -2566,6 +2911,11 @@
               "train": "558"
             },
             {
+              "departure": "15:52",
+              "arrival": "16:01",
+              "train": "776"
+            },
+            {
               "departure": "16:02",
               "arrival": "16:11",
               "train": "756"
@@ -2594,6 +2944,11 @@
               "departure": "17:22",
               "arrival": "17:31",
               "train": "660"
+            },
+            {
+              "departure": "17:32",
+              "arrival": "17:39",
+              "train": "76"
             },
             {
               "departure": "17:42",
